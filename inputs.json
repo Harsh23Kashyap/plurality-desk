@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "tactics": [
+    "intros",
+    "unfold",
+    "simpl",
+    "auto"
+  ],
+  "model_counts": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "histograms": "All ordered four-part nonnegative integer compositions of model_count, lexicographic order",
+  "block_orders": "All24permutations of tactic indices0,1,2,3 in itertools.permutations order; zero-count blocks retained",
+  "score_profiles": [
+    {
+      "name": "increasing",
+      "scores": [
+        10,
+        20,
+        30,
+        40
+      ]
+    },
+    {
+      "name": "decreasing",
+      "scores": [
+        40,
+        30,
+        20,
+        10
+      ]
+    },
+    {
+      "name": "equal",
+      "scores": [
+        25,
+        25,
+        25,
+        25
+      ]
+    }
+  ],
+  "score_denominator": 100,
+  "rounds": 1,
+  "source_archive_sha256": "b434b09315b046244a7dc29ba78ccc91edd1051267a942bfad1b95d6e02f3061",
+  "source_function_sha256": "66e5f1049736f9740fac61d4eef08b8c44b5c415977d986865ee40aeed4cf456",
+  "interpretation": "Authored first-round predictor-output fixtures, executing released voting code without models or Coq; not benchmark proof performance"
+}
