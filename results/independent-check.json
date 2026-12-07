@@ -1,0 +1,61 @@
+{
+  "summary": {
+    "fixtures": 35280,
+    "lower_count_winner": 480,
+    "reference_difference": 480,
+    "gated_difference": 0
+  },
+  "by_model_count": {
+    "2": {
+      "fixtures": 720,
+      "lower_count_winner": 0,
+      "reference_difference": 0,
+      "gated_difference": 0
+    },
+    "3": {
+      "fixtures": 1440,
+      "lower_count_winner": 0,
+      "reference_difference": 0,
+      "gated_difference": 0
+    },
+    "4": {
+      "fixtures": 2520,
+      "lower_count_winner": 0,
+      "reference_difference": 0,
+      "gated_difference": 0
+    },
+    "5": {
+      "fixtures": 4032,
+      "lower_count_winner": 0,
+      "reference_difference": 0,
+      "gated_difference": 0
+    },
+    "6": {
+      "fixtures": 6048,
+      "lower_count_winner": 240,
+      "reference_difference": 240,
+      "gated_difference": 0
+    },
+    "7": {
+      "fixtures": 8640,
+      "lower_count_winner": 0,
+      "reference_difference": 0,
+      "gated_difference": 0
+    },
+    "8": {
+      "fixtures": 11880,
+      "lower_count_winner": 240,
+      "reference_difference": 240,
+      "gated_difference": 0
+    }
+  },
+  "rows_independently_checked": 35280,
+  "corruptions_rejected": [
+    "altered_winner",
+    "altered_vote_count",
+    "altered_input",
+    "missing_row"
+  ],
+  "study_sha256": "72666af9dee4767947d672aa944b7e45b0b30618b9c2ddfa485e0bbd588b0212",
+  "scope": "Independent same-author analytic checker, not external review"
+}
