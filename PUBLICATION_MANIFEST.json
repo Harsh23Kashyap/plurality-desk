@@ -1,0 +1,132 @@
+{
+  "scope": "Reviewed public derivative; excludes manifest itself to avoid recursive hash",
+  "files": [
+    {
+      "path": ".github/workflows/pages.yml",
+      "bytes": 1119,
+      "sha256": "d520b7996bc43eb3cbbd74415037e97bd5dce7e8629653b6b43c217d1c00bd65"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 31,
+      "sha256": "dc7ac41fa5fa0fcaa9fc1be5cbcc389bacf58bbf2ca4313da8a2bf4f3fdf25d4"
+    },
+    {
+      "path": "FINDINGS.md",
+      "bytes": 2383,
+      "sha256": "0fed7dec47c61f622d165d8964b06e2054c467edc81fe724b4439ec85da44787"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 980,
+      "sha256": "f7ad65844ff5a93613a7a3475fb37dc4dfbdd023e1a0868e26fd97967519fb06"
+    },
+    {
+      "path": "PROTOCOL.md",
+      "bytes": 4388,
+      "sha256": "30fccdb9904f27410b59b5aa8e04206a894c48f8e0db8215de6914b3d80fd234"
+    },
+    {
+      "path": "QUALITY.md",
+      "bytes": 1670,
+      "sha256": "3925a2089ab0c12bb91606cd41cd9525afe0a18e0376138beb68936011c6c3ea"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2282,
+      "sha256": "4d0893e6c51c5ad90eb54b17c6677c20d64274a864b45ed786ea9a3d45f7d07b"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 2442,
+      "sha256": "24204e5418dce75923a5c26da69d970269d84baddc33acb2f8b023c65db2809f"
+    },
+    {
+      "path": "analysis/prospective-seal.sha256",
+      "bytes": 156,
+      "sha256": "66a3a1f7aa6c6987720420493fcd7a9c5bced235c54c54cde6851ef32a5399c7"
+    },
+    {
+      "path": "baseline_vote.py",
+      "bytes": 3056,
+      "sha256": "ea25866f604ccdff190ed62154e2d869af869d8a1016e726de899edad9d83dbb"
+    },
+    {
+      "path": "build.py",
+      "bytes": 825,
+      "sha256": "aeccfc33b513c55ad40e64956c336568f8c46a2e0d2f4b82e076d4569c001a6a"
+    },
+    {
+      "path": "check.py",
+      "bytes": 3348,
+      "sha256": "bf88a804515237452e38591629241b7530966376da8407c8f7c6fd34251f3b65"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 231,
+      "sha256": "e0dacb201171c550e74d1318434cb6b75025b295297266732a1dfa38a4c60d41"
+    },
+    {
+      "path": "inputs.json",
+      "bytes": 1151,
+      "sha256": "64da2bf717e0e945a3587e975585a2f75f499d6cfd7d51e67459f667c64bdd1b"
+    },
+    {
+      "path": "results/independent-check.json",
+      "bytes": 1429,
+      "sha256": "db4e91ad0b1936d41294bfcdf6fe683a68cd0078ff39d0ac727d578e8c0cbbb3"
+    },
+    {
+      "path": "results/study.json",
+      "bytes": 939784,
+      "sha256": "72666af9dee4767947d672aa944b7e45b0b30618b9c2ddfa485e0bbd588b0212"
+    },
+    {
+      "path": "run.py",
+      "bytes": 3938,
+      "sha256": "0095740822584462fb19ed7ca4e0b556d87f0a4ea22181f3b44b913a863f1bee"
+    },
+    {
+      "path": "wait_for_artifact.py",
+      "bytes": 882,
+      "sha256": "09a93b9229fc24c12dc1af2f491efe763ba3f2a4ad3188c97fd3e5d72b94258b"
+    },
+    {
+      "path": "website/404.html",
+      "bytes": 254,
+      "sha256": "4dafe3ca307421046f6dff651d5ca383db0093ef94b2fdc9b6939f0092545aff"
+    },
+    {
+      "path": "website/app.d8fc444cf85eec5a.js",
+      "bytes": 6806,
+      "sha256": "d8fc444cf85eec5a85780a77822ff9dbdde71b2a5bdf1931d324bb785003e9a7"
+    },
+    {
+      "path": "website/app.js",
+      "bytes": 6806,
+      "sha256": "d8fc444cf85eec5a85780a77822ff9dbdde71b2a5bdf1931d324bb785003e9a7"
+    },
+    {
+      "path": "website/index.html",
+      "bytes": 12689,
+      "sha256": "fbd8f68c742e08df399bee423d5ae3bf5c02c2dcc80529bdf1e372358b015bca"
+    },
+    {
+      "path": "website/study.json",
+      "bytes": 939784,
+      "sha256": "72666af9dee4767947d672aa944b7e45b0b30618b9c2ddfa485e0bbd588b0212"
+    }
+  ],
+  "excluded": [
+    "private correspondence",
+    "private source archives/reading/execution notes",
+    "original result archive",
+    "models",
+    "credentials/resumes"
+  ]
+}
